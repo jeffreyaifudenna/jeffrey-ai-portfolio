@@ -4,14 +4,15 @@ Live: https://jeffrey-ai-portfolio.vercel.app/
 
 ## Stack
 Plain HTML, CSS and JS, no build step. Shared styles in `theme.css`, shared behavior in `theme.js`.
-Server code: `api/contact.js` and `api/subscribe.js` (Vercel functions, use nodemailer), and `middleware.js`.
+Server code: `api/contact.js` and `api/subscribe.js` (Vercel functions, use nodemailer), plus the bot counter (`middleware.js`, `api/bots.js`).
 
 ## Bot counter
-`middleware.js` counts self-identified bots (GPTBot, ClaudeBot, Googlebot...) into the shared counter shown at
-https://www.kaizenlabai.com/bots/ (site key "portfolio"). It is GENERATED: edit `kaizenlabai-site/lib/bots.js`
-or `tools/make-satellite.mjs` there, then `node tools/make-satellite.mjs portfolio > ../jeffrey-ai-portfolio/middleware.js`.
-People's visits are never logged. Needs the KaizenLabAI Upstash store connected to this Vercel project
-(KV_REST_API_URL / KV_REST_API_TOKEN); does nothing without it.
+`middleware.js` counts self-identified bots (GPTBot, ClaudeBot, Googlebot...), `api/bots.js` serves the counts, and
+`bots/index.html` is an UNLISTED page showing them (/bots/, noindex; don't link it or add it to the sitemap).
+Counts live in the KaizenLabAI Upstash store (connected to this project as KV_REST_API_URL / KV_REST_API_TOKEN) under
+this site's own prefix "portfolio:", separate from KaizenLabAI's. All three files are GENERATED: edit
+`kaizenlabai-site/lib/bots.js` or `tools/make-satellite.mjs` there, then `node tools/make-satellite.mjs portfolio ../jeffrey-ai-portfolio`.
+People's visits are never logged.
 
 ## Deploy
 Vercel deploys automatically on every push to `main`. A push is a live release.
