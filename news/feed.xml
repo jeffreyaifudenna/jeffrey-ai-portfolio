@@ -6,7 +6,47 @@
     <atom:link href="https://jeffrey-ai-portfolio.vercel.app/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short daily digest of AI news, researched and written each morning by an AI task. Every story links to its source.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier [Reported]</title>
+      <link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link>
+      <guid isPermaLink="false">2026-11-30:Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>Anthropic CEO Dario Amodei says the company pushed pre-training of its next model from November to January to tighten security and alignment work, moving over 100 staff onto safety projects. His essay also calls for laws that block risky models, mandatory testing, and a waiting period on self-improving AI.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A frontier lab slowing itself down while asking for binding rules raises pressure on rivals and lawmakers, and could shift release timelines for the models builders rely on. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google [Reported]</title>
+      <link>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/</link>
+      <guid isPermaLink="false">2026-11-30:Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>AWS is adding Quick Docs, Quick Sheets and Quick Slides to its AWS Quick workspace, where AI agents can edit files, comment and make tracked changes alongside staff. Docs enters preview in December, with Sheets and Slides following in January; pricing starts at $20 per user per month.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Office files are becoming shared spaces for people and agents, and a third cloud giant joining in makes agent-friendly document tools a mainstream expectation. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
+      <guid isPermaLink="false">2026-11-30:Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Build</category>
+      <description>IBM released two open models, 2B and 500M parameters, that turn document pages into structured output while keeping tables, formulas and reading order. They are Apache 2.0 licensed and run with Transformers, vLLM, MLX-VLM and Docling.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Small, free models that convert PDFs cleanly into Markdown or JSON are a practical upgrade for anyone building search or RAG over messy documents. &#8212; Hugging Face (IBM)</description>
+    </item>
+    <item>
+      <title>Apple strikes deals with news publishers to make Siri AI more useful [Reported]</title>
+      <link>https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/</link>
+      <guid isPermaLink="false">2026-11-30:Apple strikes deals with news publishers to make Siri AI more useful</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>Apple says it has signed partnerships with news outlets including AP, the BBC, CNN and The Washington Post so Siri AI can answer questions with current reporting. Terms were not disclosed, and Apple plans to add more publishers over time.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Licensing news instead of fighting over it is becoming the norm for AI assistants, which shapes what fresh information consumer AI can cite. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Chinese giants use only local tech on best open-weight model to date [Reported]</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239</link>
+      <guid isPermaLink="false">2026-11-30:Chinese giants use only local tech on best open-weight model to date</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>China Mobile released Xing4.1 Preview, a 285-billion-parameter open-weight model with a one-million-token context window. It was trained with Huawei&#x27;s MindSpore framework on 8,192 Ascend chips, without Western hardware.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; It shows large Chinese firms can train capable open models despite export limits on US chips, which matters for anyone tracking the chip-control debate or open model options. &#8212; The Register</description>
+    </item>
     <item>
       <title>German software firm SAP is reportedly cutting at least 10,000 jobs in AI push [Reported]</title>
       <link>https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html</link>
@@ -206,46 +246,6 @@
       <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
       <category>Research</category>
       <description>Ai2 released RoboTrack-Bench, a human-annotated test of 307 robot videos, and RoboTrack-15M, a synthetic training set. Leading point trackers score noticeably lower on it than on a comparable benchmark, and fine-tuning improves two of them.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Robotics research needs harder real-world tests, and this supplies both a benchmark and training data. One model is noncommercial, which limits commercial use. &#8212; Hugging Face blog (Ai2)</description>
-    </item>
-    <item>
-      <title>Nvidia reverses course and brings Jensen Huang back as CEO [Reported]</title>
-      <link>https://techcrunch.com/2026/11/23/nvidia-reverses-course-and-brings-jensen-huang-back-as-ceo/</link>
-      <guid isPermaLink="false">2026-11-23:Nvidia reverses course and brings Jensen Huang back as CEO</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industry</category>
-      <description>Nvidia&#x27;s board reinstated Jensen Huang as CEO less than two weeks after he resigned, saying it consulted senior US officials and found no national security risk. Shares opened roughly 30% higher.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Leadership at the biggest AI chip supplier affects pricing, supply and roadmap confidence for anyone building on GPUs. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Perplexity and Intelligence</title>
-      <link>https://openai.com/index/perplexity-and-intelligence/</link>
-      <guid isPermaLink="false">2026-11-23:Perplexity and Intelligence</guid>
-      <pubDate>Sun, 22 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Policy</category>
-      <description>OpenAI&#x27;s chief scientist proposes perplexity on held-out data as a shared yardstick for comparing AI developers and setting safety standards. OpenAI says it will publish its internal pretraining perplexity numbers and floats industry-wide limits.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A common, checkable metric could become the basis for safety rules, so it is worth watching whether other labs adopt it. &#8212; OpenAI</description>
-    </item>
-    <item>
-      <title>Can AI help scientists identify promising drug candidates?</title>
-      <link>https://openai.com/index/introducing-medchembench/</link>
-      <guid isPermaLink="false">2026-11-23:Can AI help scientists identify promising drug candidates?</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Research</category>
-      <description>OpenAI introduced MedChemBench, 99 medicinal chemistry problems drawn from published papers and patents. Its best model scored 84.5% of available credit, strongest at rebuilding molecule structures and weaker at ranking compounds and predicting properties.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; It shows where models are already useful in chemistry and where they are not. OpenAI itself says it does not prove drug discovery ability. &#8212; OpenAI</description>
-    </item>
-    <item>
-      <title>How to build and maintain an agentic evaluation</title>
-      <link>https://huggingface.co/blog/agentic-evals</link>
-      <guid isPermaLink="false">2026-11-23:How to build and maintain an agentic evaluation</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>A walkthrough of adapting a Terminal-Bench task into a narrower lab evaluation. The authors found a shortcut script could pass the first version, so they added per-step checks, and several models passed every run, so the set could not rank them.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A practical lesson for anyone testing agents: weak checks and tasks that are too easy give you results that mean little. &#8212; Hugging Face Blog</description>
-    </item>
-    <item>
-      <title>AI Gateway now runs canary ZDR audits</title>
-      <link>https://vercel.com/changelog/ai-gateway-now-runs-canary-zdr-audits</link>
-      <guid isPermaLink="false">2026-11-23:AI Gateway now runs canary ZDR audits</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>Vercel&#x27;s AI Gateway now tests inference providers with unique canary URLs placed in prompts, logging any request to them. This checks whether prompt content is read outside the inference path when Zero Data Retention is requested.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Useful if you send sensitive data to models: it is a technical check on providers, though Vercel says it does not replace contracts or audits. &#8212; Vercel Changelog</description>
     </item>
   </channel>
 </rss>

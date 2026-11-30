@@ -1,6 +1,61 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "days": [
+    {
+      "date": "2026-11-30",
+      "stories": [
+        {
+          "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+          "source": "TechCrunch",
+          "published": "2026-11-30",
+          "kind": "Policy",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "summary": "Anthropic CEO Dario Amodei says the company pushed pre-training of its next model from November to January to tighten security and alignment work, moving over 100 staff onto safety projects. His essay also calls for laws that block risky models, mandatory testing, and a waiting period on self-improving AI.",
+          "why": "A frontier lab slowing itself down while asking for binding rules raises pressure on rivals and lawmakers, and could shift release timelines for the models builders rely on."
+        },
+        {
+          "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+          "source": "TechCrunch",
+          "published": "2026-11-30",
+          "kind": "Industry",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+          "summary": "AWS is adding Quick Docs, Quick Sheets and Quick Slides to its AWS Quick workspace, where AI agents can edit files, comment and make tracked changes alongside staff. Docs enters preview in December, with Sheets and Slides following in January; pricing starts at $20 per user per month.",
+          "why": "Office files are becoming shared spaces for people and agents, and a third cloud giant joining in makes agent-friendly document tools a mainstream expectation."
+        },
+        {
+          "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "source": "Hugging Face (IBM)",
+          "published": "2026-11-30",
+          "kind": "Build",
+          "status": "confirmed",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "summary": "IBM released two open models, 2B and 500M parameters, that turn document pages into structured output while keeping tables, formulas and reading order. They are Apache 2.0 licensed and run with Transformers, vLLM, MLX-VLM and Docling.",
+          "why": "Small, free models that convert PDFs cleanly into Markdown or JSON are a practical upgrade for anyone building search or RAG over messy documents."
+        },
+        {
+          "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+          "source": "TechCrunch",
+          "published": "2026-11-30",
+          "kind": "Industry",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+          "summary": "Apple says it has signed partnerships with news outlets including AP, the BBC, CNN and The Washington Post so Siri AI can answer questions with current reporting. Terms were not disclosed, and Apple plans to add more publishers over time.",
+          "why": "Licensing news instead of fighting over it is becoming the norm for AI assistants, which shapes what fresh information consumer AI can cite."
+        },
+        {
+          "title": "Chinese giants use only local tech on best open-weight model to date",
+          "source": "The Register",
+          "published": "2026-11-30",
+          "kind": "Industry",
+          "status": "reported",
+          "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+          "summary": "China Mobile released Xing4.1 Preview, a 285-billion-parameter open-weight model with a one-million-token context window. It was trained with Huawei's MindSpore framework on 8,192 Ascend chips, without Western hardware.",
+          "why": "It shows large Chinese firms can train capable open models despite export limits on US chips, which matters for anyone tracking the chip-control debate or open model options."
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "stories": [
