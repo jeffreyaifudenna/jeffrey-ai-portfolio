@@ -1,6 +1,61 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "days": [
+    {
+      "date": "2026-12-01",
+      "stories": [
+        {
+          "title": "Anthropic's bombshell cryptography breakthrough is kind of fine, actually",
+          "source": "MIT Technology Review",
+          "published": "2026-12-01",
+          "kind": "Research",
+          "status": "reported",
+          "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+          "summary": "After days of rumors about an encryption-breaking discovery, Anthropic published a new attack on the lattice math behind the ML-KEM and ML-DSA post-quantum standards. It only works at very large key sizes and needs a huge quantum computer, so Anthropic and outside experts say today's security is not affected.",
+          "why": "AI is now finding real results in cryptanalysis. The practical risk is nil today, but it is an early signal that post-quantum schemes may get weaker over time."
+        },
+        {
+          "title": "Google backtracks on controversial AI training policy",
+          "source": "TechCrunch",
+          "published": "2026-11-30",
+          "kind": "Policy",
+          "status": "confirmed",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+          "summary": "Google is adding a separate setting that lets people keep their Search history on while opting out of having future activity in Search, Maps and Shopping used to train generative AI. Before, the only way out was turning history off entirely. The setting rolls out globally over the coming months.",
+          "why": "A clear example of user data controls being split apart under pressure from advocacy groups and legal threats, which other AI products may be pushed to copy."
+        },
+        {
+          "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+          "source": "Hugging Face blog (Ai2)",
+          "published": "2026-12-01",
+          "kind": "Build",
+          "status": "confirmed",
+          "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+          "summary": "Ai2 released DR Tulu 2, a 4B-parameter open deep research agent that it says leads open agents on 9 of 10 benchmarks. It also released DR-Anything, a framework that builds offline search environments for training, so teams do not need paid web search APIs. Weights, code and environments are public.",
+          "why": "A small, fully open research agent you can run and retrain yourself, plus tooling that cuts the cost of training agents on search tasks."
+        },
+        {
+          "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+          "source": "TechCrunch",
+          "published": "2026-12-01",
+          "kind": "Industry",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "summary": "UK startup Aries Global, which buys established business software companies and adds AI to their products, raised $500 million from General Catalyst's Customer Value Fund. It has bought more than 10 companies and plans much larger deals, aiming to grow revenue rather than cut costs.",
+          "why": "Buying old software firms and retrofitting them with AI is becoming a funded strategy of its own, a sign of where investors expect AI value to show up."
+        },
+        {
+          "title": "New AI-driven chemistry discovery points the way to 'alien science'",
+          "source": "TechCrunch",
+          "published": "2026-11-30",
+          "kind": "Research",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "summary": "Molecule.one and Google DeepMind paired Gemini with an automated lab that proposed, planned, ran and analyzed chemistry experiments in about a month. It found a one-pot reaction useful for drug-like molecules, though humans had to fix an ingredient clash and caught hallucinated citations.",
+          "why": "Shows how close AI plus robotic labs are to running the full research loop, and where human checks are still clearly needed."
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "stories": [

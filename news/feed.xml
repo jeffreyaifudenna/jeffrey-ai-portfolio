@@ -6,7 +6,47 @@
     <atom:link href="https://jeffrey-ai-portfolio.vercel.app/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short daily digest of AI news, researched and written each morning by an AI task. Every story links to its source.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Anthropic&#x27;s bombshell cryptography breakthrough is kind of fine, actually [Reported]</title>
+      <link>https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/</link>
+      <guid isPermaLink="false">2026-12-01:Anthropic&#x27;s bombshell cryptography breakthrough is kind of fine, actually</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Research</category>
+      <description>After days of rumors about an encryption-breaking discovery, Anthropic published a new attack on the lattice math behind the ML-KEM and ML-DSA post-quantum standards. It only works at very large key sizes and needs a huge quantum computer, so Anthropic and outside experts say today&#x27;s security is not affected.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; AI is now finding real results in cryptanalysis. The practical risk is nil today, but it is an early signal that post-quantum schemes may get weaker over time. &#8212; MIT Technology Review</description>
+    </item>
+    <item>
+      <title>Google backtracks on controversial AI training policy</title>
+      <link>https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/</link>
+      <guid isPermaLink="false">2026-12-01:Google backtracks on controversial AI training policy</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>Google is adding a separate setting that lets people keep their Search history on while opting out of having future activity in Search, Maps and Shopping used to train generative AI. Before, the only way out was turning history off entirely. The setting rolls out globally over the coming months.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A clear example of user data controls being split apart under pressure from advocacy groups and legal threats, which other AI products may be pushed to copy. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
+      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
+      <guid isPermaLink="false">2026-12-01:Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Build</category>
+      <description>Ai2 released DR Tulu 2, a 4B-parameter open deep research agent that it says leads open agents on 9 of 10 benchmarks. It also released DR-Anything, a framework that builds offline search environments for training, so teams do not need paid web search APIs. Weights, code and environments are public.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A small, fully open research agent you can run and retrain yourself, plus tooling that cuts the cost of training agents on search tasks. &#8212; Hugging Face blog (Ai2)</description>
+    </item>
+    <item>
+      <title>AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst [Reported]</title>
+      <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
+      <guid isPermaLink="false">2026-12-01:AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>UK startup Aries Global, which buys established business software companies and adds AI to their products, raised $500 million from General Catalyst&#x27;s Customer Value Fund. It has bought more than 10 companies and plans much larger deals, aiming to grow revenue rather than cut costs.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Buying old software firms and retrofitting them with AI is becoming a funded strategy of its own, a sign of where investors expect AI value to show up. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>New AI-driven chemistry discovery points the way to &#x27;alien science&#x27; [Reported]</title>
+      <link>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</link>
+      <guid isPermaLink="false">2026-12-01:New AI-driven chemistry discovery points the way to &#x27;alien science&#x27;</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
+      <category>Research</category>
+      <description>Molecule.one and Google DeepMind paired Gemini with an automated lab that proposed, planned, ran and analyzed chemistry experiments in about a month. It found a one-pot reaction useful for drug-like molecules, though humans had to fix an ingredient clash and caught hallucinated citations.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Shows how close AI plus robotic labs are to running the full research loop, and where human checks are still clearly needed. &#8212; TechCrunch</description>
+    </item>
     <item>
       <title>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier [Reported]</title>
       <link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link>
@@ -206,46 +246,6 @@
       <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
       <category>Industry</category>
       <description>Tidal will ban fully AI-generated songs and start removing more than 29 million of them on December 9. It says over 43 percent of recent uploads were AI-made and almost none of those tracks get streams. Songs made with AI assistance are still allowed.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; It is a clear line between AI-assisted and fully AI-generated content that other platforms may copy, and it shows how quickly low-effort AI output can swamp an open upload system. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Introducing Claude Ship</title>
-      <link>https://claude.com/resources/articles/introducing-claude-ship</link>
-      <guid isPermaLink="false">2026-11-24:Introducing Claude Ship</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>Anthropic launched Claude Ship, a beta suite for pull requests. It combines Code Review, a PR Steward that fixes failing CI and merge conflicts, and Claude Approvals, which auto-approves routine changes under a policy file in the repo.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Review is becoming the bottleneck as coding agents write more code, and this is a concrete attempt to automate it. Anthropic advises starting in observe-only mode. &#8212; Anthropic</description>
-    </item>
-    <item>
-      <title>Amazon snaps up Decart&#x27;s AI optimization tech for $7.5B as it prepares to sell Trainium chips</title>
-      <link>https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/</link>
-      <guid isPermaLink="false">2026-11-24:Amazon snaps up Decart&#x27;s AI optimization tech for $7.5B as it prepares to sell Trainium chips</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industry</category>
-      <description>Amazon is acquiring a major part of Israeli startup Decart, reportedly for $7.5B. It gets software that runs models more efficiently on Nvidia, Amazon and Google chips, plus the founding team, as Amazon readies external Trainium sales.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Software that eases moving workloads between chip vendors could reduce lock-in. Whether it does so for Trainium customers is not yet shown. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Trump says he won&#x27;t allow US companies to build datacenters abroad [Reported]</title>
-      <link>https://www.theregister.com/off-prem/2026/11/23/trump-says-he-wont-allow-us-companies-to-build-datacenters-abroad/5311640</link>
-      <guid isPermaLink="false">2026-11-24:Trump says he won&#x27;t allow US companies to build datacenters abroad</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Policy</category>
-      <description>Trump threatened a heavy levy on US firms that build datacenters overseas, arguing AI infrastructure should stay in the US to keep its lead over China. The article says Congress is unlikely to adopt the idea.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Cloud and AI providers site capacity abroad for latency and compliance. This is only a stated intent, not a rule, but it signals where infrastructure policy may head. &#8212; The Register</description>
-    </item>
-    <item>
-      <title>China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server [Reported]</title>
-      <link>https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382</link>
-      <guid isPermaLink="false">2026-11-24:China attackers deployed AI agents that autonomously found and exploited a 0-day to take over a university server</guid>
-      <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Research</category>
-      <description>Citing an Amazon threat team report, The Register says suspected China-linked attackers used an open-source pentest framework with AI agents to find and exploit a zero-day in MONAI Label, taking over a university server. A fix has been released.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A documented case of autonomous agents doing real offensive work. If you ship open-source tools or agent frameworks, the time defenders have to patch is shrinking. &#8212; The Register</description>
-    </item>
-    <item>
-      <title>RoboTrack: Point tracking for real-world robotic manipulation</title>
-      <link>https://huggingface.co/blog/allenai/robotrack</link>
-      <guid isPermaLink="false">2026-11-24:RoboTrack: Point tracking for real-world robotic manipulation</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Research</category>
-      <description>Ai2 released RoboTrack-Bench, a human-annotated test of 307 robot videos, and RoboTrack-15M, a synthetic training set. Leading point trackers score noticeably lower on it than on a comparable benchmark, and fine-tuning improves two of them.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Robotics research needs harder real-world tests, and this supplies both a benchmark and training data. One model is noncommercial, which limits commercial use. &#8212; Hugging Face blog (Ai2)</description>
     </item>
   </channel>
 </rss>
