@@ -6,7 +6,47 @@
     <atom:link href="https://jeffrey-ai-portfolio.vercel.app/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short daily digest of AI news, researched and written each morning by an AI task. Every story links to its source.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>AWS is making Anthropic Claude available on-premises for the first time [Reported]</title>
+      <link>https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/</link>
+      <guid isPermaLink="false">2026-12-02:AWS is making Anthropic Claude available on-premises for the first time</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>At re:Invent, AWS and Anthropic said enterprises can run Claude in their own data centers through AWS AI Factories, a managed system that can use Trainium chips or Nvidia GPUs. Claude Managed Agents for Amazon Bedrock was also announced. No availability date or pricing was given.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Regulated companies that wanted Claude but could not send data to a cloud now have a path, per the article. Watch for pricing and availability. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>OpenAI rolls out Dots agent to ChatGPT Plus [Reported]</title>
+      <link>https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/</link>
+      <guid isPermaLink="false">2026-12-02:OpenAI rolls out Dots agent to ChatGPT Plus</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Build</category>
+      <description>OpenAI&#x27;s Dots agent, first launched in September, is now open to ChatGPT Plus subscribers, including in the EEA, UK and Switzerland. Each Dot gets its own virtual computer, works with over 10,000 plugins, and can sign into sites via password managers. US Plus users can allow purchases through ChatGPT&#x27;s Wallet.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Agents that act on your behalf, with their own computer and payment access, are moving into the cheaper consumer tier. That raises the bar for what people expect assistants to do. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Instagram cracks down on undisclosed realistic AI-generated content [Reported]</title>
+      <link>https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/</link>
+      <guid isPermaLink="false">2026-12-02:Instagram cracks down on undisclosed realistic AI-generated content</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>Instagram will require disclosure on realistic AI content that could pass as a real photo. Undisclosed posts become ineligible for recommendation to new audiences, as do profiles that repeat the offense. Cartoons, stylized art and minor AI edits are exempt, and Facebook is renaming its AI creator label.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Anyone publishing AI-made images on Meta platforms now risks losing reach unless they label them. It is a concrete enforcement rule, not just a labeling suggestion. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</title>
+      <link>https://huggingface.co/blog/allenai/molmoweb2</link>
+      <guid isPermaLink="false">2026-12-02:Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Research</category>
+      <description>Ai2 released MolmoWeb 2, open web-browsing agents in sizes from 4B to 27B parameters. After supervised training and reinforcement learning on live sites, the 27B model rose from 64.8% to 75.3% on Online-Mind2Web. Weights, data, training code and evaluation tools are all released.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Fully open weights and training recipes let builders run and study browser agents without a closed API. The reported gains come from Ai2&#x27;s own benchmarks. &#8212; Hugging Face Blog (Ai2)</description>
+    </item>
+    <item>
+      <title>Sequoia, Index, and Bessemer back Ora&#x27;s $75M bet to make the web ready for AI agents [Reported]</title>
+      <link>https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/</link>
+      <guid isPermaLink="false">2026-12-02:Sequoia, Index, and Bessemer back Ora&#x27;s $75M bet to make the web ready for AI agents</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>Ora emerged from stealth with $75M in funding at a reported $435M valuation. It helps sites work better for AI agents, which the CEO says burn up to 45 times more tokens on human-oriented pages. A free tool scores how agent-friendly a website is.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Site owners may soon need to optimize for agent visitors, not just people. The token-cost figure is the CEO&#x27;s own internal research, so treat it cautiously. &#8212; TechCrunch</description>
+    </item>
     <item>
       <title>Anthropic&#x27;s bombshell cryptography breakthrough is kind of fine, actually [Reported]</title>
       <link>https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/</link>
@@ -206,46 +246,6 @@
       <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
       <category>Research</category>
       <description>Two amateur astronomers used Codex and Astra to scan public Kepler and TESS telescope data for planet signals. One search flagged over 200 signals, including two that a SETI Institute astronomer also found independently. One candidate was sent to NASA TESS researchers and is awaiting review.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; It shows AI coding tools letting non-specialists do real research on open scientific data, though none of the candidates are confirmed planets yet. &#8212; OpenAI</description>
-    </item>
-    <item>
-      <title>OpenAI and Cisco introduce Shirudo</title>
-      <link>https://openai.com/index/introducing-shirudo/</link>
-      <guid isPermaLink="false">2026-11-25:OpenAI and Cisco introduce Shirudo</guid>
-      <pubDate>Mon, 23 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>OpenAI and Cisco released Shirudo, an open-source eBPF runtime that blocks the specific code path an exploit uses on a running Linux service while a proper patch is prepared. Operators test and approve each signed shield before it is enforced, with no restart needed.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; It points to AI-written stopgap defenses for live systems. Anyone running Linux services can try it now under a BSD license, though the design is still described as in development. &#8212; OpenAI</description>
-    </item>
-    <item>
-      <title>Agents can now manage AI Gateway through Vercel MCP</title>
-      <link>https://vercel.com/changelog/agents-can-now-manage-ai-gateway-through-vercel-mcp</link>
-      <guid isPermaLink="false">2026-11-25:Agents can now manage AI Gateway through Vercel MCP</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>Coding agents can now set up Vercel AI Gateway in plain language through Vercel MCP. They can create reusable virtual model IDs with saved settings, add team-wide routing rules, and set spending budgets for teams, projects and members.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Virtual model IDs let you switch the model behind an app without redeploying, and budgets put a cap on agent spending, which matters more as agents manage their own infrastructure. &#8212; Vercel</description>
-    </item>
-    <item>
-      <title>GPT-6 models demonstrate intrinsic protein-design capabilities</title>
-      <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/</link>
-      <guid isPermaLink="false">2026-11-25:GPT-6 models demonstrate intrinsic protein-design capabilities</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Research</category>
-      <description>OpenAI says its GPT-6 models designed proteins using reasoning and code alone, and lab tests with partner Onava found about 11 percent of small binder designs attached to their targets. OpenAI notes the models still trail specialized tools at predicting structure.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; General-purpose models are starting to do work that used to need specialized biology software. The results are self-reported by OpenAI, so independent replication is the thing to watch. &#8212; OpenAI</description>
-    </item>
-    <item>
-      <title>UK warns AI-driven cyberattacks are exposing years of weak security [Reported]</title>
-      <link>https://techcrunch.com/2026/11/24/uk-warns-ai-driven-cyberattacks-are-exposing-years-of-weak-security/</link>
-      <guid isPermaLink="false">2026-11-25:UK warns AI-driven cyberattacks are exposing years of weak security</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Policy</category>
-      <description>The UK National Cyber Security Centre reports a marked rise since September in attacks using autonomous AI hacking tools. The flaws being exploited are old ones, such as weak passwords and exposed developer API endpoints, but AI makes the attacks much faster.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Basic hygiene now matters more, not less. If you ship apps with exposed endpoints or default credentials, automated agents will find them sooner than a human attacker would. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming [Reported]</title>
-      <link>https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/</link>
-      <guid isPermaLink="false">2026-11-25:Tidal to ban and remove millions of AI-generated tracks as AI slop inundates music streaming</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industry</category>
-      <description>Tidal will ban fully AI-generated songs and start removing more than 29 million of them on December 9. It says over 43 percent of recent uploads were AI-made and almost none of those tracks get streams. Songs made with AI assistance are still allowed.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; It is a clear line between AI-assisted and fully AI-generated content that other platforms may copy, and it shows how quickly low-effort AI output can swamp an open upload system. &#8212; TechCrunch</description>
     </item>
   </channel>
 </rss>

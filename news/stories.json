@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "days": [
+    {
+      "date": "2026-12-02",
+      "stories": [
+        {
+          "title": "AWS is making Anthropic Claude available on-premises for the first time",
+          "source": "TechCrunch",
+          "published": "2026-12-02",
+          "kind": "Industry",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "summary": "At re:Invent, AWS and Anthropic said enterprises can run Claude in their own data centers through AWS AI Factories, a managed system that can use Trainium chips or Nvidia GPUs. Claude Managed Agents for Amazon Bedrock was also announced. No availability date or pricing was given.",
+          "why": "Regulated companies that wanted Claude but could not send data to a cloud now have a path, per the article. Watch for pricing and availability."
+        },
+        {
+          "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+          "source": "TechCrunch",
+          "published": "2026-12-02",
+          "kind": "Build",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+          "summary": "OpenAI's Dots agent, first launched in September, is now open to ChatGPT Plus subscribers, including in the EEA, UK and Switzerland. Each Dot gets its own virtual computer, works with over 10,000 plugins, and can sign into sites via password managers. US Plus users can allow purchases through ChatGPT's Wallet.",
+          "why": "Agents that act on your behalf, with their own computer and payment access, are moving into the cheaper consumer tier. That raises the bar for what people expect assistants to do."
+        },
+        {
+          "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+          "source": "TechCrunch",
+          "published": "2026-12-02",
+          "kind": "Policy",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "summary": "Instagram will require disclosure on realistic AI content that could pass as a real photo. Undisclosed posts become ineligible for recommendation to new audiences, as do profiles that repeat the offense. Cartoons, stylized art and minor AI edits are exempt, and Facebook is renaming its AI creator label.",
+          "why": "Anyone publishing AI-made images on Meta platforms now risks losing reach unless they label them. It is a concrete enforcement rule, not just a labeling suggestion."
+        },
+        {
+          "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+          "source": "Hugging Face Blog (Ai2)",
+          "published": "2026-12-02",
+          "kind": "Research",
+          "status": "confirmed",
+          "url": "https://huggingface.co/blog/allenai/molmoweb2",
+          "summary": "Ai2 released MolmoWeb 2, open web-browsing agents in sizes from 4B to 27B parameters. After supervised training and reinforcement learning on live sites, the 27B model rose from 64.8% to 75.3% on Online-Mind2Web. Weights, data, training code and evaluation tools are all released.",
+          "why": "Fully open weights and training recipes let builders run and study browser agents without a closed API. The reported gains come from Ai2's own benchmarks."
+        },
+        {
+          "title": "Sequoia, Index, and Bessemer back Ora's $75M bet to make the web ready for AI agents",
+          "source": "TechCrunch",
+          "published": "2026-12-02",
+          "kind": "Industry",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+          "summary": "Ora emerged from stealth with $75M in funding at a reported $435M valuation. It helps sites work better for AI agents, which the CEO says burn up to 45 times more tokens on human-oriented pages. A free tool scores how agent-friendly a website is.",
+          "why": "Site owners may soon need to optimize for agent visitors, not just people. The token-cost figure is the CEO's own internal research, so treat it cautiously."
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "stories": [
