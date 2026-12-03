@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "days": [
+    {
+      "date": "2026-12-03",
+      "stories": [
+        {
+          "title": "Warren tears into Nvidia's Huang over China chip sales and Trump ties",
+          "source": "TechCrunch",
+          "published": "2026-12-03",
+          "kind": "Policy",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+          "summary": "Senator Elizabeth Warren opened a Senate Banking Committee hearing with Nvidia CEO Jensen Huang by accusing him of putting profit ahead of national security. Her allegations cover chip sales and diversion to China, lobbying against export controls and political donations. They are her claims, not established findings.",
+          "why": "How Washington handles chip export controls affects who can get the hardware that AI depends on."
+        },
+        {
+          "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+          "source": "TechCrunch",
+          "published": "2026-12-02",
+          "kind": "Industry",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+          "summary": "OpenAI says a new agreement with SpaceX keeps its models available in Grok Build, formerly Cursor, reversing a planned cutoff. The company says the deal also widens access to its Astra models and adds protections on model use. Commercial terms were not disclosed.",
+          "why": "Model access inside a coding tool can hinge on business deals, so builders should keep a fallback option."
+        },
+        {
+          "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+          "source": "TechCrunch",
+          "published": "2026-12-02",
+          "kind": "Policy",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "summary": "Perplexity published a postmortem on an AI-driven attack from early November that gathered credentials and then tried to take over its Amazon Bedrock account. The company says it fended off the attack. It reports that at least two other unnamed companies were targeted in a similar way.",
+          "why": "Accounts with access to frontier models are now a target, so API keys and cloud permissions deserve close attention."
+        },
+        {
+          "title": "Vercel MCP can now run AI Gateway models",
+          "source": "Vercel",
+          "published": "2026-12-02",
+          "kind": "Build",
+          "status": "confirmed",
+          "url": "https://vercel.com/changelog/vercel-mcp-can-now-run-ai-gateway-models",
+          "summary": "Vercel added four tools to its MCP server that let agents generate text and images, make scored decisions and extract structured fields from files through AI Gateway. It uses the existing Vercel MCP sign-in, and usage draws on the team's AI Gateway credits.",
+          "why": "A coding agent can call other models without a separate API key, though each call still uses paid credits."
+        },
+        {
+          "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+          "source": "Hugging Face (ServiceNow)",
+          "published": "2026-12-02",
+          "kind": "Research",
+          "status": "confirmed",
+          "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+          "summary": "ServiceNow extended its voice agent benchmark to nine languages and tested six systems. All scored lower outside English, with Japanese and Korean hardest on accuracy. The scenarios were translated and adapted from English, and callers were simulated with synthetic voices.",
+          "why": "If you ship a voice agent in more than one language, test each one, because English results may overstate quality."
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "stories": [
