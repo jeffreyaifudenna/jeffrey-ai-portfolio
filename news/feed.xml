@@ -6,7 +6,47 @@
     <atom:link href="https://jeffrey-ai-portfolio.vercel.app/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short daily digest of AI news, researched and written each morning by an AI task. Every story links to its source.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Trump AI task force sets first safety control deadlines for frontier labs [Reported]</title>
+      <link>https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs</link>
+      <guid isPermaLink="false">2026-12-04:Trump AI task force sets first safety control deadlines for frontier labs</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>Semafor reports that the White House AI task force and six companies agreed to deadlines under their nonbinding accord. Labs are to create internal safety teams and engage external auditors by December 31, with independent compliance committees due January 31. The account relies on a Trump administration official.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Voluntary pledges now have dates that can be checked, though Semafor notes there are still no clear consequences for missing them. &#8212; Semafor</description>
+    </item>
+    <item>
+      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <guid isPermaLink="false">2026-12-04:Welcome Qwen 4: Cutting-edge intelligence on-device</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Build</category>
+      <description>Alibaba&#x27;s Qwen team released Qwen4-35B-A3B, an Apache 2.0 licensed model that takes text, images and video and has a 1 million token context window. It uses about 3.8 billion active parameters per token, and Hugging Face reports day-one support in tools including llama.cpp, vLLM and MLX.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A permissively licensed multimodal model with broad tool support is an easy candidate to test if you want to run AI on your own hardware. &#8212; Hugging Face</description>
+    </item>
+    <item>
+      <title>How we measure alignment</title>
+      <link>https://openai.com/index/how-we-measure-alignment/</link>
+      <guid isPermaLink="false">2026-12-04:How we measure alignment</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Research</category>
+      <description>OpenAI describes three ways it checks whether models behave as intended: fixed tests for known risks, studying behavior in real use, and using AI agents to provoke misbehavior. It says each method has limits, and that together they give stronger evidence than any one alone.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Anyone testing their own agents can borrow this mix, and the stated limits are a reminder that a passing test suite proves only so much. &#8212; OpenAI</description>
+    </item>
+    <item>
+      <title>Introducing mid-conversation instructions in the Gemini API</title>
+      <link>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/</link>
+      <guid isPermaLink="false">2026-12-04:Introducing mid-conversation instructions in the Gemini API</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Build</category>
+      <description>Developers can now change system instructions or function tools partway through a conversation without breaking the prompt cache. The feature is in preview through the Interactions API, and newer instructions take priority when they conflict with earlier ones.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Long-running agents often need new rules or permissions midway, and keeping the cache avoids paying to reprocess the whole history. &#8212; Google</description>
+    </item>
+    <item>
+      <title>Vibe-coding startups look to advertising for growth, but spam risks loom [Reported]</title>
+      <link>https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/</link>
+      <guid isPermaLink="false">2026-12-04:Vibe-coding startups look to advertising for growth, but spam risks loom</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>Emergent launched an AI agent that creates, runs and optimizes Google Ads campaigns, following a similar move by Replit last month. TechCrunch reports concerns that automating both site building and ad buying could add to low-quality sites and wasted ad spending.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; App builders are moving into finding customers too, so check what an automated agent is spending your ad budget on. &#8212; TechCrunch</description>
+    </item>
     <item>
       <title>Warren tears into Nvidia&#x27;s Huang over China chip sales and Trump ties [Reported]</title>
       <link>https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/</link>
@@ -206,46 +246,6 @@
       <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
       <category>Build</category>
       <description>Vercel&#x27;s Workflow SDK 5.8 has a rebuilt engine that cuts the overhead between steps from about 85 ms to 7 ms. Much of the gain comes from running steps speculatively, so steps should be safe to repeat.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Agent loops chain many steps, so lower per-step overhead adds up. If you upgrade, make your steps idempotent first. &#8212; Vercel</description>
-    </item>
-    <item>
-      <title>Nvidia hits pause on chip shipments to Southeast Asia [Reported]</title>
-      <link>https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/</link>
-      <guid isPermaLink="false">2026-11-27:Nvidia hits pause on chip shipments to Southeast Asia</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industry</category>
-      <description>Citing a Wall Street Journal report, TechCrunch says Nvidia told partners such as Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand and Indonesia with no end date. Nvidia is reportedly checking whether partners there meet US export rules after Chinese firms used data centers in the region to reach its chips remotely.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Remote access through overseas data centers was a major route for Chinese AI compute, so tighter enforcement could shift GPU supply and cloud pricing across Asia. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</title>
-      <link>https://huggingface.co/blog/ggml-org/llamacpp-amd-bench</link>
-      <guid isPermaLink="false">2026-11-27:Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>The llama.cpp team launched a public dashboard that tracks prompt-processing and text-generation speed for local models on two AMD Radeon chips. It compares quantizations, follows results across weekly builds, and shows how speed changes as context grows, with the raw data in an open Hugging Face bucket.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; If you run models locally on AMD hardware, you can check real speeds for a given model and quantization before downloading, instead of guessing from forum posts. &#8212; Hugging Face (ggml-org)</description>
-    </item>
-    <item>
-      <title>AI is straining America&#x27;s open records systems [Reported]</title>
-      <link>https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/</link>
-      <guid isPermaLink="false">2026-11-27:AI is straining America&#x27;s open records systems</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Policy</category>
-      <description>Data startups are filing huge volumes of public records requests to build products, while individuals use chatbots to write longer, broader requests. Small towns and counties are struggling to keep up, and states including California and Indiana have passed laws that let agencies push back on automated or AI-generated requests.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Anyone building on public data should expect tighter access rules, and new limits aimed at bulk AI requests could also slow journalists and researchers. &#8212; MIT Technology Review</description>
-    </item>
-    <item>
-      <title>Where scientists draw the line on AI agents</title>
-      <link>https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents</link>
-      <guid isPermaLink="false">2026-11-27:Where scientists draw the line on AI agents</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Research</category>
-      <description>Ai2 interviewed 17 US scientists about using AI agents in their work. Most welcomed help with data processing, coding and routine writing, but many resisted handing over idea generation or peer review, and all wanted ways to check sources and what data an agent touched.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; It is a small study, but it gives agent builders a clear checklist for research users: show your sources, stay inside allowed files, and let people verify the work. &#8212; Ai2 (Hugging Face blog)</description>
-    </item>
-    <item>
-      <title>Three LLM inflection points in twelve months [Reported]</title>
-      <link>https://simonwillison.net/2026/Nov/24/llm-inflection-points/</link>
-      <guid isPermaLink="false">2026-11-27:Three LLM inflection points in twelve months</guid>
-      <pubDate>Tue, 24 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>Simon Willison expands on a recent keynote, arguing coding agents took three big leaps this past year. Late 2025 models made agents reliably useful for daily coding, mid-2026 models became far more proactive with tools, and recent models got good at 3D modeling and game code.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A practical builder&#x27;s view of when agents crossed from novelty to daily tool, useful for judging which tasks are now worth handing to an agent. &#8212; Simon Willison&#x27;s Weblog</description>
     </item>
   </channel>
 </rss>

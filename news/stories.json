@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "days": [
+    {
+      "date": "2026-12-04",
+      "stories": [
+        {
+          "title": "Trump AI task force sets first safety control deadlines for frontier labs",
+          "source": "Semafor",
+          "published": "2026-12-03",
+          "kind": "Policy",
+          "status": "reported",
+          "url": "https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs",
+          "summary": "Semafor reports that the White House AI task force and six companies agreed to deadlines under their nonbinding accord. Labs are to create internal safety teams and engage external auditors by December 31, with independent compliance committees due January 31. The account relies on a Trump administration official.",
+          "why": "Voluntary pledges now have dates that can be checked, though Semafor notes there are still no clear consequences for missing them."
+        },
+        {
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "source": "Hugging Face",
+          "published": "2026-12-04",
+          "kind": "Build",
+          "status": "confirmed",
+          "url": "https://huggingface.co/blog/qwen4",
+          "summary": "Alibaba's Qwen team released Qwen4-35B-A3B, an Apache 2.0 licensed model that takes text, images and video and has a 1 million token context window. It uses about 3.8 billion active parameters per token, and Hugging Face reports day-one support in tools including llama.cpp, vLLM and MLX.",
+          "why": "A permissively licensed multimodal model with broad tool support is an easy candidate to test if you want to run AI on your own hardware."
+        },
+        {
+          "title": "How we measure alignment",
+          "source": "OpenAI",
+          "published": "2026-12-03",
+          "kind": "Research",
+          "status": "confirmed",
+          "url": "https://openai.com/index/how-we-measure-alignment/",
+          "summary": "OpenAI describes three ways it checks whether models behave as intended: fixed tests for known risks, studying behavior in real use, and using AI agents to provoke misbehavior. It says each method has limits, and that together they give stronger evidence than any one alone.",
+          "why": "Anyone testing their own agents can borrow this mix, and the stated limits are a reminder that a passing test suite proves only so much."
+        },
+        {
+          "title": "Introducing mid-conversation instructions in the Gemini API",
+          "source": "Google",
+          "published": "2026-12-03",
+          "kind": "Build",
+          "status": "confirmed",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "summary": "Developers can now change system instructions or function tools partway through a conversation without breaking the prompt cache. The feature is in preview through the Interactions API, and newer instructions take priority when they conflict with earlier ones.",
+          "why": "Long-running agents often need new rules or permissions midway, and keeping the cache avoids paying to reprocess the whole history."
+        },
+        {
+          "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+          "source": "TechCrunch",
+          "published": "2026-12-03",
+          "kind": "Industry",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+          "summary": "Emergent launched an AI agent that creates, runs and optimizes Google Ads campaigns, following a similar move by Replit last month. TechCrunch reports concerns that automating both site building and ad buying could add to low-quality sites and wasted ad spending.",
+          "why": "App builders are moving into finding customers too, so check what an automated agent is spending your ad budget on."
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "stories": [
