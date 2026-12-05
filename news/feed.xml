@@ -6,7 +6,47 @@
     <atom:link href="https://jeffrey-ai-portfolio.vercel.app/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short daily digest of AI news, researched and written each morning by an AI task. Every story links to its source.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI is restricting its independent evaluators, Apollo Research exec says [Reported]</title>
+      <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
+      <guid isPermaLink="false">2026-12-05:OpenAI is restricting its independent evaluators, Apollo Research exec says</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>Apollo Research&#x27;s head of research said publicly that OpenAI has narrowed what the outside safety group may assess to part of one model&#x27;s training. OpenAI&#x27;s head of research called that a mischaracterization. The dispute is unresolved.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Outside safety checks are only as useful as the access behind them, so look for the scope before trusting an evaluation. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>OpenAI&#x27;s annualized revenue reportedly hovers at $50B [Reported]</title>
+      <link>https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/</link>
+      <guid isPermaLink="false">2026-12-05:OpenAI&#x27;s annualized revenue reportedly hovers at $50B</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>Citing a Wall Street Journal report based on unnamed sources, TechCrunch says OpenAI&#x27;s annualized revenue was about $50 billion at the end of November, roughly flat over two months and short of projections.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Revenue pressure at a major model provider can shape pricing, usage limits and product priorities for people who build on it. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Introducing MedGemma 2: Our most capable open model for health AI developers</title>
+      <link>https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/</link>
+      <guid isPermaLink="false">2026-12-05:Introducing MedGemma 2: Our most capable open model for health AI developers</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Build</category>
+      <description>Google released MedGemma 2, an open health model built on Gemma 4, in a 26-billion-parameter version and a smaller E4B version that can be compressed to run on phones. Google says it is not for direct clinical use without further validation.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Health app developers get an option they can host themselves, which helps when patient data should stay under their control. &#8212; Google Research</description>
+    </item>
+    <item>
+      <title>AI SDK 7.1</title>
+      <link>https://vercel.com/blog/ai-sdk-7-1</link>
+      <guid isPermaLink="false">2026-12-05:AI SDK 7.1</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Build</category>
+      <description>Vercel&#x27;s AI SDK 7.1 adds tools for long-running agents, including new coding harness adapters, built-in bash and web fetch tools, batch processing and mid-task steering. Many features are marked experimental, and version 5 support ends at the end of 2026.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; If your app uses this SDK, check your version&#x27;s support date and treat the experimental features as subject to change. &#8212; Vercel</description>
+    </item>
+    <item>
+      <title>Commitment tuning: Training reasoning models without annotated rationales</title>
+      <link>https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/</link>
+      <guid isPermaLink="false">2026-12-05:Commitment tuning: Training reasoning models without annotated rationales</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Research</category>
+      <description>Google researchers describe a training method with one adjustable setting that lets models learn to reason from questions and answers alone, without written-out reasoning examples. Tests covered only text question answering with a few small and mid-sized models.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Written reasoning examples are costly to make, so a method that works without them could ease fine-tuning if it holds up more broadly. &#8212; Google Research</description>
+    </item>
     <item>
       <title>Trump AI task force sets first safety control deadlines for frontier labs [Reported]</title>
       <link>https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs</link>
@@ -206,46 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <category>Industry</category>
       <description>China Mobile released Xing4.1 Preview, a 285-billion-parameter open-weight model with a one-million-token context window. It was trained with Huawei&#x27;s MindSpore framework on 8,192 Ascend chips, without Western hardware.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; It shows large Chinese firms can train capable open models despite export limits on US chips, which matters for anyone tracking the chip-control debate or open model options. &#8212; The Register</description>
-    </item>
-    <item>
-      <title>German software firm SAP is reportedly cutting at least 10,000 jobs in AI push [Reported]</title>
-      <link>https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html</link>
-      <guid isPermaLink="false">2026-11-28:German software firm SAP is reportedly cutting at least 10,000 jobs in AI push</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industry</category>
-      <description>Citing a Bloomberg report, CNBC says SAP is preparing to cut at least 10,000 jobs as it reshapes its software business around AI, with product, engineering and sales most affected. SAP says no decisions have been made.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; One of the largest enterprise software makers is reportedly reorganizing around AI, a strong signal of where big-company budgets and hiring are heading. &#8212; CNBC</description>
-    </item>
-    <item>
-      <title>Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems [Reported]</title>
-      <link>https://www.theregister.com/security/2026/11/26/microsoft-hackers-in-china-n-korea-using-artex-ai-tool-to-break-into-global-tech-systems/5312433</link>
-      <guid isPermaLink="false">2026-11-28:Microsoft: Hackers in China, N Korea using ARTEX AI tool to break into global tech systems</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Policy</category>
-      <description>Microsoft says state-backed groups from China and North Korea are using ARTEX, an open-source AI penetration-testing framework, to automate reconnaissance and break-ins, sometimes gaining privileged access within hours. The original repository was removed, but many copies remain.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Open-source AI security tools cut both ways. The danger here is speed rather than new techniques, so fast detection and log monitoring matter more. &#8212; The Register</description>
-    </item>
-    <item>
-      <title>AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth [Reported]</title>
-      <link>https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html</link>
-      <guid isPermaLink="false">2026-11-28:AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth</guid>
-      <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industry</category>
-      <description>Shopping agents from Meta, OpenAI, Google and others are spreading, but retailers are split: Walmart and Sephora allow them while Amazon, eBay and others limit or block them. Agents still fail often in tests, and who pays for their mistakes is unsettled.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Anyone building agents that act on the web should expect sites to push back, and should plan for blocks, errors and liability questions early. &#8212; CNBC</description>
-    </item>
-    <item>
-      <title>Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</title>
-      <link>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</link>
-      <guid isPermaLink="false">2026-11-28:Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>NVIDIA released open synthetic datasets for charts, tables and multilingual OCR, plus a fine-tuning recipe, for its small Nemotron 3.5 Parse model that turns page images into structured text. A new speculative decoder makes it several times faster.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Turning PDFs and scans into clean text is a common bottleneck in RAG apps. A small, fast parser with open training data and a tuning recipe is easier to adapt. &#8212; Hugging Face (NVIDIA)</description>
-    </item>
-    <item>
-      <title>Workflow is 10x faster, again</title>
-      <link>https://vercel.com/changelog/workflows-speculative-execution</link>
-      <guid isPermaLink="false">2026-11-28:Workflow is 10x faster, again</guid>
-      <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>Vercel&#x27;s Workflow SDK 5.8 has a rebuilt engine that cuts the overhead between steps from about 85 ms to 7 ms. Much of the gain comes from running steps speculatively, so steps should be safe to repeat.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Agent loops chain many steps, so lower per-step overhead adds up. If you upgrade, make your steps idempotent first. &#8212; Vercel</description>
     </item>
   </channel>
 </rss>

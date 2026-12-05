@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "days": [
+    {
+      "date": "2026-12-05",
+      "stories": [
+        {
+          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+          "source": "TechCrunch",
+          "published": "2026-12-04",
+          "kind": "Policy",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "summary": "Apollo Research's head of research said publicly that OpenAI has narrowed what the outside safety group may assess to part of one model's training. OpenAI's head of research called that a mischaracterization. The dispute is unresolved.",
+          "why": "Outside safety checks are only as useful as the access behind them, so look for the scope before trusting an evaluation."
+        },
+        {
+          "title": "OpenAI's annualized revenue reportedly hovers at $50B",
+          "source": "TechCrunch",
+          "published": "2026-12-04",
+          "kind": "Industry",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+          "summary": "Citing a Wall Street Journal report based on unnamed sources, TechCrunch says OpenAI's annualized revenue was about $50 billion at the end of November, roughly flat over two months and short of projections.",
+          "why": "Revenue pressure at a major model provider can shape pricing, usage limits and product priorities for people who build on it."
+        },
+        {
+          "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+          "source": "Google Research",
+          "published": "2026-12-03",
+          "kind": "Build",
+          "status": "confirmed",
+          "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+          "summary": "Google released MedGemma 2, an open health model built on Gemma 4, in a 26-billion-parameter version and a smaller E4B version that can be compressed to run on phones. Google says it is not for direct clinical use without further validation.",
+          "why": "Health app developers get an option they can host themselves, which helps when patient data should stay under their control."
+        },
+        {
+          "title": "AI SDK 7.1",
+          "source": "Vercel",
+          "published": "2026-12-03",
+          "kind": "Build",
+          "status": "confirmed",
+          "url": "https://vercel.com/blog/ai-sdk-7-1",
+          "summary": "Vercel's AI SDK 7.1 adds tools for long-running agents, including new coding harness adapters, built-in bash and web fetch tools, batch processing and mid-task steering. Many features are marked experimental, and version 5 support ends at the end of 2026.",
+          "why": "If your app uses this SDK, check your version's support date and treat the experimental features as subject to change."
+        },
+        {
+          "title": "Commitment tuning: Training reasoning models without annotated rationales",
+          "source": "Google Research",
+          "published": "2026-12-04",
+          "kind": "Research",
+          "status": "confirmed",
+          "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+          "summary": "Google researchers describe a training method with one adjustable setting that lets models learn to reason from questions and answers alone, without written-out reasoning examples. Tests covered only text question answering with a few small and mid-sized models.",
+          "why": "Written reasoning examples are costly to make, so a method that works without them could ease fine-tuning if it holds up more broadly."
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "stories": [
