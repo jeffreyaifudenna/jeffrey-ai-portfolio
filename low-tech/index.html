@@ -72,7 +72,6 @@ button:focus-visible{outline:3px solid #7DB3DE;outline-offset:3px}
 #rest .lock{opacity:.6}
 #rest.saver .lock{display:none}
 .sh button.pri{background:#5E98C6;color:#fff}
-.sh .by{margin:16px 0 0;font-size:14px}.sh .by a{color:#5E98C6;font-weight:700;text-decoration:none}
 </style>
 <main id="home" aria-label="Activities">
   <div class="grid" id="grid"></div>
@@ -84,10 +83,9 @@ button:focus-visible{outline:3px solid #7DB3DE;outline-offset:3px}
 <div id="sheet" hidden>
   <div class="sh" role="dialog" aria-labelledby="sht">
     <h2 id="sht">For grown-ups</h2>
-    <p>Eight quiet, wordless activities with no scores or ads. The only sound is sand in the zen garden. Press and hold the lock to get back here. The lake screensaver comes on after 1 minute without a touch (any tap closes it) and when the play timer ends (only a grown-up can close it then).</p>
+    <p>No scores, no ads. Hold the lock to come back here. The lake screensaver starts after 1 minute idle, and when the timer ends (only a grown-up can close it then).</p>
     <div class="tm"><h3>Play timer</h3><div class="sl"><input type="range" id="tmr" min="0" max="30" step="1" value="0" aria-label="Play timer in minutes"><b id="tmv">Off</b></div><div class="left"><span id="left">No timer set.</span><button id="restnow">Rest now</button></div></div>
     <div class="row"><button class="pri" id="fs">Full screen</button><button id="snd">Sand sound: on</button><button id="saver">Screensaver</button><button id="shx">Done</button></div>
-    <p class="by"><a href="/">Made by JeffreyAiFudenna &rarr;</a></p>
   </div>
 </div>
 <div id="rest" hidden><canvas></canvas><button class="lock" id="lock2" aria-label="For grown-ups: press and hold"><svg width="46" height="46" viewBox="0 0 46 46"><circle class="ring" cx="23" cy="23" r="21"/></svg><svg width="18" height="20" viewBox="0 0 18 20"><rect x="2" y="8" width="14" height="11" rx="3" fill="#8E9C95"/><path d="M5 8V6a4 4 0 0 1 8 0v2" fill="none" stroke="#8E9C95" stroke-width="2.2"/></svg></button></div>
