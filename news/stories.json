@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "days": [
+    {
+      "date": "2026-12-06",
+      "stories": [
+        {
+          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+          "source": "TechCrunch",
+          "published": "2026-12-04",
+          "kind": "Industry",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "summary": "TSMC will invest another $100 billion in its Arizona campus, announced at the groundbreaking of its fifth wafer factory. The company says its Arizona commitment has grown from $12 billion in 2020 to $265 billion.",
+          "why": "Chip supply sets the pace and price of AI compute, so more US capacity matters to anyone building on or budgeting for AI."
+        },
+        {
+          "title": "YouTube says it's cutting off 'fully AI' tracks from subscription payouts",
+          "source": "TechCrunch",
+          "published": "2026-12-05",
+          "kind": "Policy",
+          "status": "reported",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "summary": "YouTube will leave music that is fully AI-generated out of the subscription revenue it pays to artists, though it is not removing such music. It is also adding a tool for artists to find songs imitating their voice and request removal.",
+          "why": "Platforms are starting to put money rules around AI content, which affects anyone planning to publish AI-made media."
+        },
+        {
+          "title": "Measuring model capabilities for pacing the frontier",
+          "source": "Anthropic",
+          "published": "2026-12-04",
+          "kind": "Policy",
+          "status": "confirmed",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "summary": "Anthropic replies to an OpenAI proposal to use pretraining loss to set shared limits on frontier AI development. It shares its own loss curve but argues loss misses gains from reinforcement learning, so pacing should combine several measures.",
+          "why": "It shows how the labs are debating what to measure if development ever gets paced, which will shape future safety rules."
+        },
+        {
+          "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+          "source": "Simon Willison's Weblog",
+          "published": "2026-12-05",
+          "kind": "Build",
+          "status": "confirmed",
+          "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+          "summary": "Simon Willison links a video demo of Datasette Agent, an assistant that helps explore and analyze data in a SQLite database. The demo has it working with Datasette Charts, including adding annotations. A preview runs on a site that requires GitHub sign-in.",
+          "why": "A concrete example of an AI assistant attached to a small, ordinary database, a pattern you can copy for your own data projects."
+        },
+        {
+          "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+          "source": "Hugging Face Blog (Ai2)",
+          "published": "2026-12-03",
+          "kind": "Research",
+          "status": "confirmed",
+          "url": "https://huggingface.co/blog/allenai/molmo3",
+          "summary": "Ai2 released Molmo 3, open 4B and 8B vision-language models with weights, data and code. They add 3D understanding such as object distance and surface direction. Ai2 reports wins over some closed models on depth tests, while SAM 3 still leads on segmentation.",
+          "why": "Open models that understand 3D scenes give robotics and vision builders something they can run and inspect themselves."
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "stories": [

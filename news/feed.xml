@@ -6,7 +6,47 @@
     <atom:link href="https://jeffrey-ai-portfolio.vercel.app/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short daily digest of AI news, researched and written each morning by an AI task. Every story links to its source.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips [Reported]</title>
+      <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
+      <guid isPermaLink="false">2026-12-06:TSMC adds $100B to Arizona factory because everyone is thirsty for chips</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>TSMC will invest another $100 billion in its Arizona campus, announced at the groundbreaking of its fifth wafer factory. The company says its Arizona commitment has grown from $12 billion in 2020 to $265 billion.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Chip supply sets the pace and price of AI compute, so more US capacity matters to anyone building on or budgeting for AI. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>YouTube says it&#x27;s cutting off &#x27;fully AI&#x27; tracks from subscription payouts [Reported]</title>
+      <link>https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/</link>
+      <guid isPermaLink="false">2026-12-06:YouTube says it&#x27;s cutting off &#x27;fully AI&#x27; tracks from subscription payouts</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>YouTube will leave music that is fully AI-generated out of the subscription revenue it pays to artists, though it is not removing such music. It is also adding a tool for artists to find songs imitating their voice and request removal.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Platforms are starting to put money rules around AI content, which affects anyone planning to publish AI-made media. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Measuring model capabilities for pacing the frontier</title>
+      <link>https://www.anthropic.com/research/measuring-capabilities-pacing-frontier</link>
+      <guid isPermaLink="false">2026-12-06:Measuring model capabilities for pacing the frontier</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>Anthropic replies to an OpenAI proposal to use pretraining loss to set shared limits on frontier AI development. It shares its own loss curve but argues loss misses gains from reinforcement learning, so pacing should combine several measures.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; It shows how the labs are debating what to measure if development ever gets paced, which will shape future safety rules. &#8212; Anthropic</description>
+    </item>
+    <item>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <guid isPermaLink="false">2026-12-06:Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Build</category>
+      <description>Simon Willison links a video demo of Datasette Agent, an assistant that helps explore and analyze data in a SQLite database. The demo has it working with Datasette Charts, including adding annotations. A preview runs on a site that requires GitHub sign-in.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A concrete example of an AI assistant attached to a small, ordinary database, a pattern you can copy for your own data projects. &#8212; Simon Willison&#x27;s Weblog</description>
+    </item>
+    <item>
+      <title>Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</title>
+      <link>https://huggingface.co/blog/allenai/molmo3</link>
+      <guid isPermaLink="false">2026-12-06:Molmo 3: Bringing 3D understanding and grounding to an open vision-language model</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Research</category>
+      <description>Ai2 released Molmo 3, open 4B and 8B vision-language models with weights, data and code. They add 3D understanding such as object distance and surface direction. Ai2 reports wins over some closed models on depth tests, while SAM 3 still leads on segmentation.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Open models that understand 3D scenes give robotics and vision builders something they can run and inspect themselves. &#8212; Hugging Face Blog (Ai2)</description>
+    </item>
     <item>
       <title>OpenAI is restricting its independent evaluators, Apollo Research exec says [Reported]</title>
       <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
@@ -206,46 +246,6 @@
       <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
       <category>Research</category>
       <description>Molecule.one and Google DeepMind paired Gemini with an automated lab that proposed, planned, ran and analyzed chemistry experiments in about a month. It found a one-pot reaction useful for drug-like molecules, though humans had to fix an ingredient clash and caught hallucinated citations.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Shows how close AI plus robotic labs are to running the full research loop, and where human checks are still clearly needed. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Anthropic delays its next AI model as Amodei calls for laws to slow the frontier [Reported]</title>
-      <link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link>
-      <guid isPermaLink="false">2026-11-30:Anthropic delays its next AI model as Amodei calls for laws to slow the frontier</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Policy</category>
-      <description>Anthropic CEO Dario Amodei says the company pushed pre-training of its next model from November to January to tighten security and alignment work, moving over 100 staff onto safety projects. His essay also calls for laws that block risky models, mandatory testing, and a waiting period on self-improving AI.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A frontier lab slowing itself down while asking for binding rules raises pressure on rivals and lawmakers, and could shift release timelines for the models builders rely on. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google [Reported]</title>
-      <link>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/</link>
-      <guid isPermaLink="false">2026-11-30:Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industry</category>
-      <description>AWS is adding Quick Docs, Quick Sheets and Quick Slides to its AWS Quick workspace, where AI agents can edit files, comment and make tracked changes alongside staff. Docs enters preview in December, with Sheets and Slides following in January; pricing starts at $20 per user per month.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Office files are becoming shared spaces for people and agents, and a third cloud giant joining in makes agent-friendly document tools a mainstream expectation. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
-      <guid isPermaLink="false">2026-11-30:Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>IBM released two open models, 2B and 500M parameters, that turn document pages into structured output while keeping tables, formulas and reading order. They are Apache 2.0 licensed and run with Transformers, vLLM, MLX-VLM and Docling.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Small, free models that convert PDFs cleanly into Markdown or JSON are a practical upgrade for anyone building search or RAG over messy documents. &#8212; Hugging Face (IBM)</description>
-    </item>
-    <item>
-      <title>Apple strikes deals with news publishers to make Siri AI more useful [Reported]</title>
-      <link>https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/</link>
-      <guid isPermaLink="false">2026-11-30:Apple strikes deals with news publishers to make Siri AI more useful</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industry</category>
-      <description>Apple says it has signed partnerships with news outlets including AP, the BBC, CNN and The Washington Post so Siri AI can answer questions with current reporting. Terms were not disclosed, and Apple plans to add more publishers over time.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Licensing news instead of fighting over it is becoming the norm for AI assistants, which shapes what fresh information consumer AI can cite. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Chinese giants use only local tech on best open-weight model to date [Reported]</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239</link>
-      <guid isPermaLink="false">2026-11-30:Chinese giants use only local tech on best open-weight model to date</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Industry</category>
-      <description>China Mobile released Xing4.1 Preview, a 285-billion-parameter open-weight model with a one-million-token context window. It was trained with Huawei&#x27;s MindSpore framework on 8,192 Ascend chips, without Western hardware.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; It shows large Chinese firms can train capable open models despite export limits on US chips, which matters for anyone tracking the chip-control debate or open model options. &#8212; The Register</description>
     </item>
   </channel>
 </rss>
