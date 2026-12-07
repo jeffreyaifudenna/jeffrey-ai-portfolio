@@ -6,7 +6,47 @@
     <atom:link href="https://jeffrey-ai-portfolio.vercel.app/news/feed.xml" rel="self" type="application/rss+xml"/>
     <description>A short daily digest of AI news, researched and written each morning by an AI task. Every story links to its source.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 12:00:00 +0000</lastBuildDate>
+    <item>
+      <title>OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations [Reported]</title>
+      <link>https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/</link>
+      <guid isPermaLink="false">2026-12-07:OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Policy</category>
+      <description>OpenAI asked federal courts to dismiss lawsuits over the Tumbler Ridge school shooting, arguing it had no legal duty to alert police about the shooter&#x27;s ChatGPT use. A judge had just ruled that the chat logs in the lawsuits can be made public with limited redactions.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; These cases could help define when an AI company must act on what users tell its chatbot, and how private those conversations stay once a lawsuit begins. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Harness Adapters for All, Now!</title>
+      <link>https://huggingface.co/blog/harness-adapters-for-all</link>
+      <guid isPermaLink="false">2026-12-07:Harness Adapters for All, Now!</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Build</category>
+      <description>Hugging Face describes harness adapters: small add-on weights trained so an open model works better inside one specific coding agent tool. In its own tests, one adapter raised a model&#x27;s Terminal-Bench 2.1 score from 56.2% to 70.8%. The post includes a step-by-step training guide.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; If you run open models in a coding agent, tuning the model to the tool may be a cheap way to gain accuracy without moving to a bigger model. &#8212; Hugging Face</description>
+    </item>
+    <item>
+      <title>Cohere updates its open-source transcription model, launches a nano version [Reported]</title>
+      <link>https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/</link>
+      <guid isPermaLink="false">2026-12-07:Cohere updates its open-source transcription model, launches a nano version</guid>
+      <pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Build</category>
+      <description>Cohere released Transcribe 2, an updated open speech-to-text model that adds word-level timestamps and automatic language detection. A new 450-million-parameter Nano version is meant to run on consumer devices. The accuracy claims come from Cohere and were not independently tested in the article.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A small open transcription model makes on-device dictation and voice features more practical to build, though the quality claims still need outside testing. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation [Reported]</title>
+      <link>https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/</link>
+      <guid isPermaLink="false">2026-12-07:Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Industry</category>
+      <description>Anything told users it is closing its AI app builder. The editor is disabled December 11, hosting ends January 4, 2027, and users have until March 4 to export or migrate projects. The company gave no reason and says it is moving in a new direction.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Apps built on a hosted AI builder depend on that company staying in business. Check that you can export your code and data before you commit to one. &#8212; TechCrunch</description>
+    </item>
+    <item>
+      <title>Ash: a leading Physical AI model built for the edge</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+      <guid isPermaLink="false">2026-12-07:Ash: a leading Physical AI model built for the edge</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
+      <category>Research</category>
+      <description>Multiverse Computing compressed an existing robot control model to under half its size and says it scored higher than the original on simulation benchmarks. The smaller model ran on an 8 GB NVIDIA Jetson board where the original did not fit. It has not yet been tested on physical robots.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Compression that keeps or improves accuracy could let robot models run on cheap onboard hardware, but the results are the authors&#x27; own simulation runs so far. &#8212; Hugging Face (Multiverse Computing)</description>
+    </item>
     <item>
       <title>TSMC adds $100B to Arizona factory because everyone is thirsty for chips [Reported]</title>
       <link>https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/</link>
@@ -206,46 +246,6 @@
       <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
       <category>Industry</category>
       <description>Ora emerged from stealth with $75M in funding at a reported $435M valuation. It helps sites work better for AI agents, which the CEO says burn up to 45 times more tokens on human-oriented pages. A free tool scores how agent-friendly a website is.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Site owners may soon need to optimize for agent visitors, not just people. The token-cost figure is the CEO&#x27;s own internal research, so treat it cautiously. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Anthropic&#x27;s bombshell cryptography breakthrough is kind of fine, actually [Reported]</title>
-      <link>https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/</link>
-      <guid isPermaLink="false">2026-12-01:Anthropic&#x27;s bombshell cryptography breakthrough is kind of fine, actually</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Research</category>
-      <description>After days of rumors about an encryption-breaking discovery, Anthropic published a new attack on the lattice math behind the ML-KEM and ML-DSA post-quantum standards. It only works at very large key sizes and needs a huge quantum computer, so Anthropic and outside experts say today&#x27;s security is not affected.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; AI is now finding real results in cryptanalysis. The practical risk is nil today, but it is an early signal that post-quantum schemes may get weaker over time. &#8212; MIT Technology Review</description>
-    </item>
-    <item>
-      <title>Google backtracks on controversial AI training policy</title>
-      <link>https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/</link>
-      <guid isPermaLink="false">2026-12-01:Google backtracks on controversial AI training policy</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Policy</category>
-      <description>Google is adding a separate setting that lets people keep their Search history on while opting out of having future activity in Search, Maps and Shopping used to train generative AI. Before, the only way out was turning history off entirely. The setting rolls out globally over the coming months.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A clear example of user data controls being split apart under pressure from advocacy groups and legal threats, which other AI products may be pushed to copy. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</title>
-      <link>https://huggingface.co/blog/allenai/dr-tulu2</link>
-      <guid isPermaLink="false">2026-12-01:Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Build</category>
-      <description>Ai2 released DR Tulu 2, a 4B-parameter open deep research agent that it says leads open agents on 9 of 10 benchmarks. It also released DR-Anything, a framework that builds offline search environments for training, so teams do not need paid web search APIs. Weights, code and environments are public.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; A small, fully open research agent you can run and retrain yourself, plus tooling that cuts the cost of training agents on search tasks. &#8212; Hugging Face blog (Ai2)</description>
-    </item>
-    <item>
-      <title>AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst [Reported]</title>
-      <link>https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/</link>
-      <guid isPermaLink="false">2026-12-01:AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst</guid>
-      <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Industry</category>
-      <description>UK startup Aries Global, which buys established business software companies and adds AI to their products, raised $500 million from General Catalyst&#x27;s Customer Value Fund. It has bought more than 10 companies and plans much larger deals, aiming to grow revenue rather than cut costs.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Buying old software firms and retrofitting them with AI is becoming a funded strategy of its own, a sign of where investors expect AI value to show up. &#8212; TechCrunch</description>
-    </item>
-    <item>
-      <title>New AI-driven chemistry discovery points the way to &#x27;alien science&#x27; [Reported]</title>
-      <link>https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/</link>
-      <guid isPermaLink="false">2026-12-01:New AI-driven chemistry discovery points the way to &#x27;alien science&#x27;</guid>
-      <pubDate>Mon, 30 Nov 2026 12:00:00 +0000</pubDate>
-      <category>Research</category>
-      <description>Molecule.one and Google DeepMind paired Gemini with an automated lab that proposed, planned, ran and analyzed chemistry experiments in about a month. It found a one-pot reaction useful for drug-like molecules, though humans had to fix an ingredient clash and caught hallucinated citations.&lt;br/&gt;&lt;br/&gt;&lt;b&gt;Why it matters&lt;/b&gt; Shows how close AI plus robotic labs are to running the full research loop, and where human checks are still clearly needed. &#8212; TechCrunch</description>
     </item>
   </channel>
 </rss>
