@@ -3,7 +3,6 @@
 Run from the repo root: python scripts/check.py
 Exit code 1 blocks the push (see scripts/install-hooks.sh).
 """
-import json
 import re
 import subprocess
 import sys
@@ -53,26 +52,6 @@ def check_html():
                 fail(f"{page.relative_to(ROOT).as_posix()}: broken local link '{ref}'")
 
 
-def check_news():
-    path = ROOT / "news" / "stories.json"
-    try:
-        data = json.loads(path.read_text(encoding="utf-8"))
-    except Exception as e:
-        fail(f"news/stories.json: not valid JSON ({e})")
-        return
-    need = ("title", "source", "published", "kind", "status", "url", "summary", "why")
-    for day in data.get("days", []):
-        for s in day.get("stories", []):
-            label = f"news/stories.json {day.get('date')} '{str(s.get('title'))[:40]}'"
-            for k in need:
-                if not s.get(k):
-                    fail(f"{label}: missing '{k}'")
-            if not str(s.get("url", "")).startswith("https://"):
-                fail(f"{label}: url must start with https://")
-            if any(c in str(v) for v in s.values() for c in "<>"):
-                fail(f"{label}: contains < or >")
-
-
 def check_secrets():
     pattern = re.compile(
         r"(sk-[A-Za-z0-9]{20,}|ghp_[A-Za-z0-9]{30,}|AKIA[0-9A-Z]{16}"
@@ -101,7 +80,6 @@ def check_secrets():
 
 
 check_html()
-check_news()
 check_secrets()
 
 if errors:

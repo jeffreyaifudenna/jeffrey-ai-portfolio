@@ -9,14 +9,14 @@ Page: https://jeffrey-ai-portfolio.vercel.app/lab.html
 An agent curates the top stories, verifies every source link and publishes a plain-English digest.
 Runs: every morning
 Needs: An AI agent that can run a daily scheduled task, web search, and git access to your own site repo.
-Read the news: https://jeffrey-ai-portfolio.vercel.app/news.html
+Read the news: https://www.kaizenlabai.com/news/
 GitHub: https://github.com/jeffreyaifudenna/jeffrey-ai-portfolio
 
 Setup prompt:
 
-Help me set up a daily AI news digest for my own website, modeled on https://jeffrey-ai-portfolio.vercel.app/news.html
+Help me set up a daily AI news digest for my own website, modeled on https://www.kaizenlabai.com/news/
 
-Reference (read it, don't copy blindly): https://github.com/jeffreyaifudenna/jeffrey-ai-portfolio. See news/stories.json (the data), news/build_feed.py (builds the RSS feed) and news.html (the page).
+Reference (read it, don't copy blindly): https://github.com/jeffreyaifudenna/kaizenlabai-site. See news/stories.json (the data), news/build_feed.py (builds the RSS feed) and news/index.html (the page).
 
 Build a scheduled task for my AI agent that runs every morning and does this:
 1. Pick exactly 5 AI stories. Start with the last 24 hours and widen to 48h, 72h, then 7 days until there are 5 verified ones. If fewer than 5 exist, publish what you have and say why.

@@ -1,0 +1,7 @@
+{
+  "redirects": [
+    { "source": "/news.html", "destination": "https://www.kaizenlabai.com/news/", "permanent": true },
+    { "source": "/news/feed.xml", "destination": "https://www.kaizenlabai.com/news/feed.xml", "permanent": true },
+    { "source": "/news/stories.json", "destination": "https://www.kaizenlabai.com/news/stories.json", "permanent": true }
+  ]
+}
