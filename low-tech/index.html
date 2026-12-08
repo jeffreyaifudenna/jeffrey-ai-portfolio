@@ -210,16 +210,24 @@ function noiseBuf(ac){if(NB&&NB.sampleRate===ac.sampleRate)return NB;const sr=ac
   buf._f=f;NB=buf;return buf}
 function tick(ac,dst){try{const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime;o.type='sine';o.frequency.setValueAtTime(R(1500,2500),t);o.frequency.exponentialRampToValueAtTime(R(900,1250),t+.08);
   g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(R(.003,.007),t+.004);g.gain.exponentialRampToValueAtTime(.0001,t+.14);o.connect(g);g.connect(dst);o.start(t);o.stop(t+.16)}catch(_){}}
+/* pop: a few soft campfire crackles (occasionally one deeper snap) */
+function pop(ac,dst,big){try{const t=ac.currentTime+R(0,.05),n=big?2:1+(Math.random()<.35?Math.floor(R(1,4)):0);
+  for(let i=0;i<n;i++){const dur=big?R(.03,.05):R(.006,.02),len=Math.max(32,Math.floor(ac.sampleRate*dur)),b=ac.createBuffer(1,len,ac.sampleRate),ch=b.getChannelData(0);
+    for(let j=0;j<len;j++)ch[j]=(Math.random()*2-1)*Math.exp(-j/len*(big?5:7));
+    const s=ac.createBufferSource(),f=ac.createBiquadFilter(),g=ac.createGain();s.buffer=b;f.type='bandpass';f.frequency.value=big?R(700,1200):R(1600,4200);f.Q.value=R(.7,1.4);g.gain.value=big?.045:R(.01,.03);
+    s.connect(f);f.connect(g);g.connect(dst);s.start(t+(i?R(.02,.14)*i:0))}}catch(_){}}
 /* bed: a quiet looping noise bed (waves, rain or snowy wind); scenes shape g and f */
 function bed(kind){const ac=actx();if(!ac)return null;try{
   const src=ac.createBufferSource(),buf=noiseBuf(ac);src.buffer=buf;src.loop=true;src.loopStart=buf._f/ac.sampleRate;src.loopEnd=buf.duration;
   const f1=ac.createBiquadFilter(),f2=ac.createBiquadFilter(),g=ac.createGain(),out=ac.createGain();out.gain.value=0;
   if(kind==='waves'){f1.type='lowpass';f1.frequency.value=480;f1.Q.value=.3;f2.type='highpass';f2.frequency.value=90;g.gain.value=.015}
   else if(kind==='rain'){f1.type='bandpass';f1.frequency.value=1500;f1.Q.value=.35;f2.type='lowpass';f2.frequency.value=4200;g.gain.value=.028}
-  else if(kind==='fire'){f1.type='lowpass';f1.frequency.value=420;f1.Q.value=.3;f2.type='highpass';f2.frequency.value=50;g.gain.value=.012}
+  else if(kind==='fire'){f1.type='lowpass';f1.frequency.value=320;f1.Q.value=.5;f2.type='highpass';f2.frequency.value=45;g.gain.value=.011}
   else{f1.type='lowpass';f1.frequency.value=300;f1.Q.value=.4;f2.type='highpass';f2.frequency.value=60;g.gain.value=.016}
-  src.connect(f1);f1.connect(f2);f2.connect(g);g.connect(out);out.connect(ac.destination);src.start();out.gain.setTargetAtTime(1,ac.currentTime,1.2);
-  let alive=true;const drip=kind==='rain'?setInterval(()=>{if(Math.random()<.45)tick(ac,out)},650):kind==='fire'?setInterval(()=>{if(Math.random()<.5)crunch('fire',R(.3,1))},220):0;
+  src.connect(f1);f1.connect(f2);f2.connect(g);g.connect(out);out.connect(ac.destination);
+  if(kind==='fire'){const hp=ac.createBiquadFilter(),gh=ac.createGain();hp.type='highpass';hp.frequency.value=2600;gh.gain.value=.003;src.connect(hp);hp.connect(gh);gh.connect(out)}
+  src.start();out.gain.setTargetAtTime(1,ac.currentTime,1.2);
+  let alive=true;const drip=kind==='rain'?setInterval(()=>{if(Math.random()<.45)tick(ac,out)},650):kind==='fire'?setInterval(()=>{const r=Math.random();if(r<.16)pop(ac,out,false);else if(r<.172)pop(ac,out,true)},120):0;
   return{ac,g,f:f1,stop(){if(!alive)return;alive=false;clearInterval(drip);try{out.gain.setTargetAtTime(0,ac.currentTime,.25);setTimeout(()=>{try{src.stop();src.disconnect();out.disconnect()}catch(_){}},1500)}catch(_){}}}
 }catch(_){return null}}
 const CRB={};
@@ -951,20 +959,21 @@ function fireflies(root){
   ell(q,fx,fb+fs*.06,fs*.75,fs*.17,'rgba(10,14,14,.45)');
   for(let i=0;i<9;i++){const a=Math.PI*(i/8),x=fx-Math.cos(a)*fs*.6,y=fb+Math.sin(a)*fs*.12;ell(q,x,y,fs*.11,fs*.07,i%2?'#5D615F':'#6E716D');ell(q,x-fs*.03,y-fs*.025,fs*.04,fs*.02,'rgba(255,255,255,.08)')}
   q.lineCap='round';[[-.35,-.08,.4,.02],[.35,-.06,-.42,.03]].forEach(([x1,y1,x2,y2])=>{q.strokeStyle='#4E3A2C';q.lineWidth=fs*.13;q.beginPath();q.moveTo(fx+x1*fs,fb+y1*fs);q.lineTo(fx+x2*fs,fb+y2*fs);q.stroke();q.strokeStyle='rgba(150,110,80,.35)';q.lineWidth=fs*.04;q.beginPath();q.moveTo(fx+x1*fs,fb+y1*fs-fs*.03);q.lineTo(fx+x2*fs,fb+y2*fs-fs*.03);q.stroke()});
-  const gl=off(64,64,d),g=gl.c;g.fillStyle=rg(g,32,32,0,32,32,32,[[0,'rgba(255,236,196,1)'],[.14,'rgba(250,202,128,.7)'],[.42,'rgba(232,168,92,.16)'],[1,'rgba(232,168,92,0)']]);g.fillRect(0,0,64,64);
+  const gl=off(64,64,d),g=gl.c;g.fillStyle=rg(g,32,32,0,32,32,32,[[0,'rgba(255,236,196,1)'],[.12,'rgba(252,210,140,.8)'],[.3,'rgba(240,180,100,.24)'],[1,'rgba(240,180,100,0)']]);g.fillRect(0,0,64,64);
   const F=[],E=[],sc=mn/600+.45;
-  const add=(x,y,bx,by)=>{if(F.length>=18)F.shift();F.push({x,y,vx:bx||0,vy:by||0,an:R(0,TAU),sp:R(5,10)*sc,ph:R(0,6),fr:R(.5,1),life:0,max:R(26,44),sz:R(.8,1.1)})};
-  for(let i=0;i<6;i++){add(R(W*.1,W*.9),R(H*.3,gy-10));F[i].life=R(2,10)}
-  const ptrs=new Map();let am=0,ea=0;
-  root.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;const p=pt(e,root);ptrs.set(e.pointerId,p);for(let i=0;i<2;i++){const a=R(0,TAU),v=R(8,18)*sc;add(p.x+R(-6,6),p.y+R(-6,6),Math.cos(a)*v,Math.sin(a)*v)}});
+  const add=(x,y,bx,by)=>{if(F.length>=12)F.shift();F.push({x,y,vx:bx||0,vy:by||0,an:R(0,TAU),sp:R(5,10)*sc,ph:R(0,6),fr:R(.5,1),life:0,max:R(26,44),sz:R(.8,1.1)})};
+  for(let i=0;i<4;i++){add(R(W*.1,W*.9),R(H*.3,gy-10));F[i].life=R(4,10)}
+  const ptrs=new Map();let am=0,ea=0,lt=0;
+  root.addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;const p=pt(e,root);ptrs.set(e.pointerId,p);const now=performance.now();if(now-lt<1200)return;lt=now;const a=R(0,TAU),v=R(6,12)*sc;add(p.x+R(-6,6),p.y+R(-6,6),Math.cos(a)*v,Math.sin(a)*v)});
   root.addEventListener('pointermove',e=>{if(ptrs.has(e.pointerId))ptrs.set(e.pointerId,pt(e,root))});
   ['pointerup','pointercancel','pointerleave'].forEach(ev=>root.addEventListener(ev,e=>ptrs.delete(e.pointerId)));
   const flame=(x,w,h,sw,col)=>{c.fillStyle=col;c.beginPath();c.moveTo(x-w/2,fb-fs*.02);c.quadraticCurveTo(x-w*.62,fb-h*.45,x+sw,fb-h);c.quadraticCurveTo(x+w*.62,fb-h*.45,x+w/2,fb-fs*.02);c.closePath();c.fill()};
   const T=[[-.17,.55,.0],[.02,.75,1.7],[.19,.5,3.1]];
   const wb=bed('fire');
   const stopL=loop((dt,t)=>{
-    am-=dt;if(am<=0){am=2.2;if(F.length<5)add(R(0,W),gy+R(-12,6),0,-R(3,7)*sc)}
+    am-=dt;if(am<=0){am=4.5;if(F.length<4)add(R(0,W),gy+R(-12,6),0,-R(3,7)*sc)}
     const fl=.85+.08*Math.sin(t*2.1)+.05*Math.sin(t*3.7+1)+.03*Math.sin(t*6.3+2);
+    if(wb)wb.g.gain.setTargetAtTime(.008+.03*(fl-.75),wb.ac.currentTime,.3);
     c.drawImage(bg.el,0,0,W,H);
     c.globalCompositeOperation='lighter';
     c.fillStyle=rg(c,fx,fb-fs*.3,1,fx,fb-fs*.3,mn*.5,[[0,`rgba(255,150,70,${(.2*fl).toFixed(3)})`],[.4,`rgba(230,120,60,${(.07*fl).toFixed(3)})`],[1,'rgba(230,120,60,0)']]);c.fillRect(fx-mn*.5,fb-fs*.3-mn*.5,mn,mn);
@@ -979,9 +988,15 @@ function fireflies(root){
       if(f.x<W*.05)tx+=f.sp;if(f.x>W*.95)tx-=f.sp;if(f.y<H*.15)ty+=f.sp;if(f.y>gy-6)ty-=f.sp*1.2;
       ptrs.forEach(p=>{const dx=p.x-f.x,dy=p.y-f.y,dd=Math.hypot(dx,dy);if(dd<mn*.3&&dd>mn*.03){tx+=dx/dd*f.sp;ty+=dy/dd*f.sp}});
       f.vx+=(tx-f.vx)*Math.min(1,dt*.9);f.vy+=(ty-f.vy)*Math.min(1,dt*.9);f.x+=f.vx*dt;f.y+=f.vy*dt;
-      const b=.25+.45*Math.pow(.5+.5*Math.sin(t*f.fr+f.ph),2),fd=Math.min(1,f.life/2.5,(f.max-f.life)/4),s=mn*.065*f.sz;
-      c.globalAlpha=b*fd*.75;c.drawImage(gl.el,f.x-s/2,f.y-s/2,s,s);c.globalAlpha=b*fd*.6;ell(c,f.x,f.y,1.3*sc,1.3*sc,'#FFE2B0')}
+      f.b=.25+.45*Math.pow(.5+.5*Math.sin(t*f.fr+f.ph),2);f.fd=Math.min(1,f.life/4,(f.max-f.life)/4);const s=mn*.06*f.sz;
+      c.globalAlpha=f.b*f.fd*.7;c.drawImage(gl.el,f.x-s/2,f.y-s/2,s,s)}
     c.globalAlpha=1;c.globalCompositeOperation='source-over';
+    const br=clamp(mn*.0065,2.6,5);
+    F.forEach(f=>{const a=Math.atan2(f.vy,f.vx||1e-3),wf=Math.sin(t*9+f.ph)*.22;c.save();c.translate(f.x,f.y);c.rotate(a);c.globalAlpha=f.fd;
+      c.fillStyle='rgba(225,228,232,.26)';c.beginPath();c.ellipse(br*.7,-br*.85,br*1.05,br*.45,-.5+wf,0,TAU);c.ellipse(br*.7,br*.85,br*1.05,br*.45,.5-wf,0,TAU);c.fill();
+      ell(c,br*.9,0,br*1.15,br*.52,'#2E2822');ell(c,br*2.05,0,br*.42,br*.4,'#3A2F26');
+      ell(c,-br*.35,0,br*.8,br*.6,`rgba(255,224,160,${Math.min(1,.5+.5*f.b/.7).toFixed(3)})`);ell(c,-br*.45,-br*.15,br*.3,br*.2,'rgba(255,248,225,.8)');
+      c.restore()});c.globalAlpha=1;
   });
   return()=>{stopL();wb&&wb.stop()};
 }
